@@ -30,7 +30,7 @@ Most RevOps engagements that fail do not fail because the work was wrong. They f
 The questions in `01` and `03` are designed to detect that early. The patterns in `04` are designed to keep you from accepting an engagement against a misaligned operating layer, which no amount of tooling work will rescue.
 
 Related field notes on the operating-layer-vs-tooling-layer distinction:
-[vadim-koenen.github.io/revops](https://vadim-koenen.github.io/revops/)
+[vadimkoenen.com/solutions](https://vadimkoenen.com/solutions/)
 
 Companion checklist for the tooling side, once scope is settled:
 [github.com/vadim-koenen/marketo-audit-checklist](https://github.com/vadim-koenen/marketo-audit-checklist)
@@ -45,4 +45,4 @@ Maintained by **Vadim Koenen** — marketing automation, RevOps, and GTM systems
 
 - Website: https://vadimkoenen.com
 - LinkedIn: https://www.linkedin.com/in/vadim-koenen-mba/
-- Field notes & case studies: https://vadim-koenen.github.io/
+- Field notes & case studies: https://vadimkoenen.com/resources/
